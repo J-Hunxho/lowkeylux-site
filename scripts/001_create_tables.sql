@@ -4,6 +4,8 @@ CREATE TABLE IF NOT EXISTS public.profiles (
   display_name TEXT,
   bio TEXT,
   avatar_url TEXT,
+  role TEXT DEFAULT 'user',
+  membership_tier TEXT DEFAULT 'public',
   created_at TIMESTAMP DEFAULT NOW(),
   updated_at TIMESTAMP DEFAULT NOW()
 );
